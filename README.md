@@ -10,4 +10,4 @@
 **File manager:** nautilus  
 **Screenshot capture:** grim  
 **Desktop video recorder:** wf-recorder  
-**Color picker:** hyprpicker  
+**Color picker:** hyprpicker  # pixel-paper-dots
