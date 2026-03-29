@@ -1,0 +1,11 @@
+[Default Applications]
+x-scheme-handler/discord=vesktop.desktop
+image/jpeg=org.kde.gwenview.desktop
+image/png=org.kde.gwenview.desktop
+application/pdf=firefox.desktop
+inode/directory=org.gnome.Nautilus.desktop
+
+[Added Associations]
+image/jpeg=org.kde.gwenview.desktop;
+image/png=org.kde.gwenview.desktop;
+application/pdf=firefox.desktop;

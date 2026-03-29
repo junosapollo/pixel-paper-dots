@@ -1,0 +1,40 @@
+[Crop]
+CropAdvancedSettingsEnabled=true
+CropRatioHeight=1
+CropRatioIndex=1
+CropRatioWidth=1
+
+[General]
+FullScreenBackground=FullScreenBackground::Image
+LastUsedVersion=210800
+SideBarPage=operations
+
+[MainWindow]
+MenuBar=Disabled
+
+[Recent Files]
+File1[$e]=/run/media/mxnxsh/Data/gallery/art/Kane Starkiller/Kane Starkiller 2_1-ig.png
+File10[$e]=/run/media/mxnxsh/Data/cinema/0stills/dune-paul-atreides-dune-novels-only-counting-the-first-one.jpg
+File2[$e]=/run/media/mxnxsh/Data/gallery/photos/film photography/aftermoon/1756030579458.jpg
+File3[$e]=/run/media/mxnxsh/Data/gallery/photos/film photography/aftermoon/1766492480449-01.jpg
+File4[$e]=/run/media/mxnxsh/Data/gallery/photos/film photography/aftermoon/1756049840467.jpg
+File5[$e]=/run/media/mxnxsh/Data/gallery/photos/film photography/aftermoon/1756177780534.jpg
+File6[$e]=/mnt/0jap/hiragana.jpg
+File7[$e]=/mnt/0college/00curriculum/EPICS/ayanabh-passport.jpg
+File8[$e]=/run/media/mxnxsh/Data/cinema/0stills/star wars 5.jpg
+File9[$e]=/run/media/mxnxsh/Data/cinema/0stills/dune-paul-atreides-dune-novels-only-counting-the-first-one-vs-v0-oig6iyunkkte1.jpg
+Name1[$e]=Kane Starkiller 2_1-ig.png
+Name10[$e]=dune-paul-atreides-dune-novels-only-counting-the-first-one.jpg
+Name2[$e]=1756030579458.jpg
+Name3[$e]=1766492480449-01.jpg
+Name4[$e]=1756049840467.jpg
+Name5[$e]=1756177780534.jpg
+Name6[$e]=hiragana.jpg
+Name7[$e]=ayanabh-passport.jpg
+Name8[$e]=star wars 5.jpg
+Name9[$e]=dune-paul-atreides-dune-novels-only-counting-the-first-one-vs-v0-oig6iyunkkte1.jpg
+
+[SideBar]
+InformationSplitterSizes=217,258
+IsVisible ViewMode=true
+SideBarSplitterSizes=191,990
